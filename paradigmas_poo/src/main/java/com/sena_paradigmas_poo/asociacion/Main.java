@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.asociacion;
+package com.sena_paradigmas_poo.asociacion;
 
 public class Main {
     public static void main(String[] args) {

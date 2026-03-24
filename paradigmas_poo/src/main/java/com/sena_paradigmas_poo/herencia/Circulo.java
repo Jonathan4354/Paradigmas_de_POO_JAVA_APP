@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.herencia;
+package com.sena_paradigmas_poo.herencia;
 
 public class Circulo extends Figura {
 

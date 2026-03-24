@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.composicion;
+package com.sena_paradigmas_poo.composicion;
 
 import java.util.ArrayList;
 import java.util.List;

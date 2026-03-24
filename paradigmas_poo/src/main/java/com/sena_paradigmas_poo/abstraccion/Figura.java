@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.abstraccion;
+package com.sena_paradigmas_poo.abstraccion;
 
 public abstract class Figura {
 

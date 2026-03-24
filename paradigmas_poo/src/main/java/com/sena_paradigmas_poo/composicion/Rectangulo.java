@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.composicion;
+package com.sena_paradigmas_poo.composicion;
 
 public class Rectangulo extends Figura {
 

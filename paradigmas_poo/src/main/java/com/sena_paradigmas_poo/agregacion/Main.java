@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.agregacion;
+package com.sena_paradigmas_poo.agregacion;
 
 import java.util.ArrayList;
 

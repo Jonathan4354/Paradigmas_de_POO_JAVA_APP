@@ -1,4 +1,4 @@
-package main.java.com.sena_paradigmas_poo.polimorfismo;
+package com.sena_paradigmas_poo.polimorfismo;
 
 import java.util.ArrayList;
 
